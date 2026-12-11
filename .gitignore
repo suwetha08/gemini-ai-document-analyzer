@@ -1,0 +1,20 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database files
+chroma_db/
+
+# IDE settings
+.vscode/
+
+# Logs
+*.log
